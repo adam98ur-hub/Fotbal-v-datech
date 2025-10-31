@@ -1,0 +1,64 @@
+---
+title: "Post With Code"
+date: "31-10-2025"
+description: "Test popisku"
+page-layout: full
+categories: [R, Report, Analýza]
+toc-location: right
+reading-time: 5
+image: images/tactics.png
+---
+
+# Úvod
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.
+
+> **Citace:**  
+> „Nullam ut elit erat. Sed aliquam sapien at sem imperdiet, et viverra mauris pretium.“
+
+---
+
+## 1️⃣ Callouty
+
+::: {.callout-note}
+**Poznámka:**  
+Toto je ukázka *note calloutu*.  
+Slouží pro zvýraznění doplňujících informací.
+:::
+
+::: {.callout-tip}
+**Tip:**  
+Používej `callout-tip` pro zvýraznění rad, doporučení nebo zkratek.
+:::
+
+::: {.callout-warning}
+**Upozornění:**  
+Tento text demonstruje *warning callout*.  
+Hodí se pro upozornění nebo varování.
+:::
+
+---
+
+## 2️⃣ Seznamy
+
+### Nečíslovaný seznam
+- Vestibulum ante ipsum primis in faucibus orci luctus.
+- Nulla eu felis a elit efficitur dignissim.
+- Phasellus scelerisque libero nec vehicula vestibulum.
+
+### Číslovaný seznam
+1. Ut id neque ex.  
+2. Nam hendrerit ac libero vitae consequat.  
+3. Integer sit amet dui posuere.
+
+---
+
+## 3️⃣ Kódové bloky
+
+Ukázka vloženého kódu v R:
+
+```{r}
+# výpočet průměrné hodnoty
+x <- c(3, 5, 7, 9)
+mean(x)
+```

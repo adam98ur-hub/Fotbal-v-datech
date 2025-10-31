@@ -1,0 +1,30 @@
+---
+title: "Fotbal, data, společnost"
+page-layout: full
+title-block-banner: false
+include-in-header: header.html
+---
+
+## Test
+
+adasdasd
+
+asdasasdasd asd as asdasd
+
+## Nejnovější články
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.
+
+## Nejnovější články
+
+-   [**Síťové vztahy ve fotbalových odborech**](posts/sitove-vztahy.qmd)\
+    <small>Publikováno: 12. září 2025</small>\
+    Krátký úvod do analýzy vztahů mezi hráčskými uniemy a národními asociacemi.
+
+-   [**Data governance v českém fotbale**](posts/data-governance.qmd)\
+    <small>Publikováno: 3. srpna 2025</small>\
+    Jak data mění rozhodovací procesy ve sportovních organizacích.

@@ -1,0 +1,39 @@
+---
+title: "Adam Urban"
+about:
+  id: hero-heading
+  template: trestles
+  image: profile.jpeg
+  image-shape: round
+  links:
+    - icon: twitter
+      text: twitter
+      href: https://twitter.com
+    - icon: github
+      text: Github
+      href: https://github.com
+back-to-top-navigation: false
+include-in-header: header.html
+---
+
+> ### „I play therefore I am: a style of play is a way of being that reveals the unique profile of each community and affirms its right to be different. Tell me how you play and I’ll tell you who you are.“
+>
+> Eduardo Galeano
+
+::: {#hero-heading}
+Adam Urban je sociolog a informační specialista působící v Praze. V současnosti je doktorandem na Fakultě sociálních věd Univerzity Karlovy, kde se zaměřuje na sociologii sportu a organizační studia – zejména na postavení profesionálních fotbalistů a roli hráčských unií v rozhodovacích procesech a správě sportu. Když se nevěnuje výzkumu mocenských sítí ve fotbale, věnuje se AI ve výzkumu a analýze fotbalových dat.
+
+**Vzdělání**\
+
+Univerzita Karlova, Praha \| Ph.D. v oboru sociologie \| 2021 – dosud\
+
+Univerzita Karlova, Praha \| Mgr. v oboru sociologie \| 2019 – 2021\
+
+Univerzita Karlova, Praha \| Bc. v oboru sociologie \| 2016 – 2019
+
+**Praxe**\
+
+Národní technická knihovna (NTK), Praha \| Informační specialista, iniciativy AI iniciativy & AI gramotnost \| 2023 – dosud\
+
+Institut sociologických studií, FSV UK \| Lektor a výzkumník \| 2023 – dosud
+:::

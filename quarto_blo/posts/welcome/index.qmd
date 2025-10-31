@@ -1,0 +1,118 @@
+---
+title: "Welcome To My Blog"
+author: "Tristan O'Malley"
+date: "2025-10-28"
+categories: [news]
+image: images/chance.jpeg
+---
+
+# Tak co je?
+
+This is the first post in a Quarto blog. Welcome!
+
+## Graf počtu gólů podle zápasu
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.
+
+## Počet gólů podle zápasu
+
+::: {#goals-chart style="background:white; border-radius:12px; padding:1rem; position:relative;"}
+:::
+
+```{=html}
+<script>
+const data = [2, 1, 3, 4, 0, 2];
+const labels = ["A", "B", "C", "D", "E", "F"];
+
+const margin = { top: 30, right: 20, bottom: 40, left: 40 },
+      width = 500 - margin.left - margin.right,
+      height = 300 - margin.top - margin.bottom;
+
+const svg = d3.select("#goals-chart")
+  .append("svg")
+  .attr("viewBox", [0, 0, width + margin.left + margin.right, height + margin.top + margin.bottom])
+  .style("max-width", "100%")
+  .style("height", "auto")
+  .style("background", "white")
+  .append("g")
+  .attr("transform", `translate(${margin.left},${margin.top})`);
+
+const x = d3.scaleBand()
+  .domain(labels)
+  .range([0, width])
+  .padding(0.1);
+
+const y = d3.scaleLinear()
+  .domain([0, d3.max(data)])
+  .range([height, 0]);
+
+svg.append("g")
+  .attr("transform", `translate(0,${height})`)
+  .call(d3.axisBottom(x));
+
+svg.append("g")
+  .call(d3.axisLeft(y).ticks(5));
+
+// tooltip
+const tooltip = d3.select("#goals-chart")
+  .append("div")
+  .attr("class", "d3-tooltip")
+  .style("position", "absolute")
+  .style("background", "rgba(0,0,0,0.8)")
+  .style("color", "#fff")
+  .style("padding", "6px 10px")
+  .style("border-radius", "6px")
+  .style("font-size", "13px")
+  .style("pointer-events", "none")
+  .style("opacity", 0);
+
+svg.selectAll(".bar")
+  .data(data.map((d,i) => ({ value: d, label: labels[i] })))
+  .join("rect")
+  .attr("class", "bar")
+  .attr("x", d => x(d.label))
+  .attr("y", d => y(d.value))
+  .attr("width", x.bandwidth())
+  .attr("height", d => height - y(d.value))
+  .attr("fill", "#4e9a7c")
+  .on("mouseover", function(event, d) {
+    d3.select(this).attr("fill", "#2c7186");
+    tooltip.style("opacity", 1)
+           .html(`<strong>Zápas:</strong> ${d.label}<br><strong>Góly:</strong> ${d.value}`);
+  })
+  .on("mousemove", function(event) {
+    const container = document.getElementById("goals-chart");
+    const bb = container.getBoundingClientRect();
+
+    // pozice kurzoru vůči kontejneru
+    const xPos = event.clientX - bb.left;
+    const yPos = event.clientY - bb.top;
+
+    tooltip
+      .style("left", (xPos + 10) + "px")
+      // odečteme margin.top i padding (1rem = 16px) → tím tooltip vytáhneme nahoru
+      .style("top", (yPos - 35) + "px");
+  })
+  .on("mouseout", function() {
+    d3.select(this).attr("fill", "#4e9a7c");
+    tooltip.style("opacity", 0);
+  });
+
+// popisky
+svg.selectAll(".label")
+  .data(data.map((d,i) => ({ value: d, label: labels[i] })))
+  .join("text")
+  .attr("x", d => x(d.label) + x.bandwidth()/2)
+  .attr("y", d => y(d.value) - 8)
+  .attr("text-anchor", "middle")
+  .attr("fill", "#203032")
+  .style("font-size", "12px")
+  .text(d => d.value);
+</script>
+```
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.

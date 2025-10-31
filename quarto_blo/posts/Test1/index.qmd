@@ -1,0 +1,13 @@
+---
+title: "Test1"
+date: "31-10-2025"
+description: Test popisku
+categories: [R, Report, Analýza, Change liga]
+toc: true
+toc-location: right
+image: images/transfer.png
+---
+
+## Test obrázku
+
+dadsassssssssssssssssssssss

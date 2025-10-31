@@ -1,0 +1,219 @@
+/*-- scss:defaults --*/
+
+/* === BARVY (DARK MODE) === */
+$body-bg: #121816;          // tmavě zeleno-šedé pozadí
+$body-color: #e8efea;       // světle šedozelený text
+$link-color: #6dc2a3;       // světlejší varianta zelené pro odkazy
+
+$navbar-bg: rgba(46,104,82,0.95); // tmavší verze #4e9a7c
+$navbar-fg: #f5f5f5;
+$navbar-hl: #ffffff;
+
+$footer-bg: #121816;
+$footer-fg: #b9c9c2;
+
+$sidebar-bg: #1a201f;
+$sidebar-fg: #d6dfd8;
+
+/* === TYPOGRAFIE === */
+$font-family-sans-serif: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+$font-size-root: 1rem;
+$h1-font-size: 2.25rem;
+$h2-font-size: 1.6rem;
+$h3-font-size: 1.25rem;
+
+/* === TOC === */
+$toc-font-size: 0.9rem;
+$toc-color: #a0b7b0;
+$toc-active-border: #4e9a7c;
+$toc-inactive-border: #2a3a35;
+
+/* === CODE BLOCKS === */
+$code-block-border-left: #4e9a7c;
+$code-block-border-left-style: solid;
+$code-block-border-left-size: 4px;
+$code-block-padding-left: 0.8em;
+$code-block-bg: #1d2523;
+$code-bg: #1d2523;
+$code-color: #d8e8df;
+
+$btn-code-copy-color: #4e9a7c;
+$btn-code-copy-color-active: #6dc2a3;
+
+/* === CALLOUTS === */
+$callout-border-width: 4px;
+$callout-color-note: #5a97a5;
+$callout-color-tip: #6dc2a3;
+$callout-color-warning: #e6b44c;
+
+/* === LAYOUT === */
+$content-padding-top: 1.3rem;
+
+/*-- scss:rules --*/
+
+/* === NAVBAR === */
+body > header.navbar,
+body > .navbar,
+.navbar.navbar-expand-lg {
+  position: sticky !important;
+  top: 0;
+  z-index: 1200;
+  backdrop-filter: blur(8px);
+  background-color: rgba(46,104,82,0.95) !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+  border-bottom: none;
+  transition: background 0.3s ease;
+}
+
+.navbar .nav-link.active {
+  background: rgba(255,255,255,0.12);
+  border-radius: 999px;
+}
+
+/* === HLAVNÍ OBSAH === */
+main.content,
+.content {
+  background: rgba(28,36,34,0.75);
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.3);
+  backdrop-filter: blur(3px);
+  margin-top: 2rem;
+  color: #e8efea;
+}
+
+/* === NADPISY === */
+main.content h2 {
+  margin-top: 2.4rem;
+  margin-bottom: 1.1rem;
+  border-left: 4px solid rgba(78,154,124,0.6);
+  padding-left: .65rem;
+  color: #f0f3f1;
+}
+
+/* === LISTING CARDS === */
+.quarto-listing .listing-item {
+  background: rgba(28,36,34,0.9);
+  border: 1px solid rgba(78,154,124,0.15);
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.3);
+}
+.quarto-listing .listing-title {
+  font-weight: 600;
+  color: #e8efea;
+}
+
+/* === TOC PANEL === */
+.sidebar.toc, .toc-active {
+  background: rgba(25,30,28,0.9);
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.25);
+}
+
+/* === POZADÍ HŘIŠTĚ === */
+body.listing-loading .bg-pitch-wrap {
+  opacity: 0.3;
+}
+.bg-pitch-wrap {
+  transition: opacity .25s ease;
+  opacity: 0.1;
+}
+
+/* === STRÁNKA S LISTINGEM === */
+body.listing-page main.content,
+body.listing-page .content {
+  background: rgba(28,36,34,0.85) !important;
+  backdrop-filter: blur(2px);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+}
+body.listing-page .bg-pitch-wrap {
+  opacity: .07;
+}
+body.listing-page .quarto-listing,
+body.listing-page .listing-container-default,
+body.listing-page .quarto-listing .listing-item {
+  background: rgba(28,36,34,0.9) !important;
+  backdrop-filter: none !important;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+}
+
+/* === SOLID MODE === */
+body.solid-mode main.content,
+body.solid-mode .content {
+  background: #1f2624 !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+  backdrop-filter: none !important;
+  border: 2px solid rgba(109,194,163,0.35);
+  transition: all 0.2s ease;
+}
+/* ====== DOLADĚNÍ KONTRASTU PRO DARK ====== */
+
+/* 1) hlavní listingové karty */
+body.quarto-dark .quarto-listing .listing-item,
+body.quarto-dark.listing-page .quarto-listing .listing-item {
+  background: rgba(28, 36, 34, 0.95) !important;
+  border: 1px solid rgba(109, 194, 163, 0.12);
+  color: #edf3f1;
+}
+
+/* datum a popisek v kartě */
+body.quarto-dark .quarto-listing .listing-item .listing-date,
+body.quarto-dark .quarto-listing .listing-item .listing-subtitle,
+body.quarto-dark .quarto-listing .listing-item p {
+  color: #c4cfca;
+}
+
+/* název článku */
+body.quarto-dark .quarto-listing .listing-title a {
+  color: #ffffff;
+}
+
+/* štítky (tagy) u článků */
+body.quarto-dark .quarto-listing .listing-categories .category,
+body.quarto-dark .quarto-listing .listing-category {
+  background: rgba(237, 245, 241, 0.06);
+  border: 1px solid rgba(237, 245, 241, 0.25);
+  color: #f5f9f8;
+}
+
+/* 2) horní lišta s filtrem v listingu */
+body.quarto-dark .quarto-listing .listing-actions .form-control,
+body.quarto-dark .quarto-listing .listing-actions input[type="search"] {
+  background: #1f2624;
+  color: #ffffff;
+  border: 1px solid rgba(243, 247, 246, 0.08);
+}
+
+body.quarto-dark .quarto-listing .listing-actions .btn,
+body.quarto-dark .quarto-listing .listing-actions button {
+  background: #111514;
+  color: #ffffff;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* 3) pravý sloupek s kategoriemi */
+body.quarto-dark .quarto-sidebar,
+body.quarto-dark .sidebar {
+  background: rgba(18, 24, 22, 0.95);
+  color: #edf3f1;
+  border-radius: 14px;
+}
+
+body.quarto-dark .sidebar h2,
+body.quarto-dark .sidebar h3 {
+  color: #ffffff;
+}
+
+body.quarto-dark .sidebar a {
+  color: #e0f3eb;
+}
+
+body.quarto-dark .sidebar a:hover {
+  color: #ffffff;
+}
+
+/* 4) aby listing úplně nepohřbil hřiště na pozadí */
+body.quarto-dark.listing-page .bg-pitch-wrap {
+  opacity: 0.12;
+}

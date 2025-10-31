@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "blog",
+    "section": "",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl."
+  },
+  {
+    "objectID": "blog.html#test",
+    "href": "blog.html#test",
+    "title": "blog",
+    "section": "",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl."
+  },
+  {
+    "objectID": "posts/Test1/index.html",
+    "href": "posts/Test1/index.html",
+    "title": "Test1",
+    "section": "",
+    "text": "dadsassssssssssssssssssssss"
+  },
+  {
+    "objectID": "posts/Test1/index.html#test-obrázku",
+    "href": "posts/Test1/index.html#test-obrázku",
+    "title": "Test1",
+    "section": "",
+    "text": "dadsassssssssssssssssssssss"
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\n\n\n\n\n\n\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl."
+  },
+  {
+    "objectID": "posts/welcome/index.html#graf-počtu-gólů-podle-zápasu",
+    "href": "posts/welcome/index.html#graf-počtu-gólů-podle-zápasu",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl."
+  },
+  {
+    "objectID": "posts/welcome/index.html#počet-gólů-podle-zápasu",
+    "href": "posts/welcome/index.html#počet-gólů-podle-zápasu",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Fotbal, data, společnost",
+    "section": "",
+    "text": "adasdasd\nasdasasdasd asd as asdasd"
+  },
+  {
+    "objectID": "index.html#test",
+    "href": "index.html#test",
+    "title": "Fotbal, data, společnost",
+    "section": "",
+    "text": "adasdasd\nasdasasdasd asd as asdasd"
+  },
+  {
+    "objectID": "index.html#nejnovější-články",
+    "href": "index.html#nejnovější-články",
+    "title": "Fotbal, data, společnost",
+    "section": "Nejnovější články",
+    "text": "Nejnovější články\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl."
+  },
+  {
+    "objectID": "index.html#nejnovější-články-1",
+    "href": "index.html#nejnovější-články-1",
+    "title": "Fotbal, data, společnost",
+    "section": "Nejnovější články",
+    "text": "Nejnovější články\n\nSíťové vztahy ve fotbalových odborech\nPublikováno: 12. září 2025\nKrátký úvod do analýzy vztahů mezi hráčskými uniemy a národními asociacemi.\nData governance v českém fotbale\nPublikováno: 3. srpna 2025\nJak data mění rozhodovací procesy ve sportovních organizacích."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.\n\nCitace:\n„Nullam ut elit erat. Sed aliquam sapien at sem imperdiet, et viverra mauris pretium.“\n\n\n\n\n\n\n\n\n\n\nPoznámka\n\n\n\nPoznámka:\nToto je ukázka note calloutu.\nSlouží pro zvýraznění doplňujících informací.\n\n\n\n\n\n\n\n\nTip\n\n\n\nTip:\nPoužívej callout-tip pro zvýraznění rad, doporučení nebo zkratek.\n\n\n\n\n\n\n\n\nVarování\n\n\n\nUpozornění:\nTento text demonstruje warning callout.\nHodí se pro upozornění nebo varování.\n\n\n\n\n\n\n\n\n\nVestibulum ante ipsum primis in faucibus orci luctus.\nNulla eu felis a elit efficitur dignissim.\nPhasellus scelerisque libero nec vehicula vestibulum.\n\n\n\n\n\nUt id neque ex.\n\nNam hendrerit ac libero vitae consequat.\n\nInteger sit amet dui posuere.\n\n\n\n\n\n\nUkázka vloženého kódu v R:\n\n# výpočet průměrné hodnoty\nx &lt;- c(3, 5, 7, 9)\nmean(x)\n\n[1] 6"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html#callouty",
+    "href": "posts/post-with-code/index.html#callouty",
+    "title": "Post With Code",
+    "section": "",
+    "text": "Poznámka\n\n\n\nPoznámka:\nToto je ukázka note calloutu.\nSlouží pro zvýraznění doplňujících informací.\n\n\n\n\n\n\n\n\nTip\n\n\n\nTip:\nPoužívej callout-tip pro zvýraznění rad, doporučení nebo zkratek.\n\n\n\n\n\n\n\n\nVarování\n\n\n\nUpozornění:\nTento text demonstruje warning callout.\nHodí se pro upozornění nebo varování."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html#seznamy",
+    "href": "posts/post-with-code/index.html#seznamy",
+    "title": "Post With Code",
+    "section": "",
+    "text": "Vestibulum ante ipsum primis in faucibus orci luctus.\nNulla eu felis a elit efficitur dignissim.\nPhasellus scelerisque libero nec vehicula vestibulum.\n\n\n\n\n\nUt id neque ex.\n\nNam hendrerit ac libero vitae consequat.\n\nInteger sit amet dui posuere."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html#kódové-bloky",
+    "href": "posts/post-with-code/index.html#kódové-bloky",
+    "title": "Post With Code",
+    "section": "",
+    "text": "Ukázka vloženého kódu v R:\n\n# výpočet průměrné hodnoty\nx &lt;- c(3, 5, 7, 9)\nmean(x)\n\n[1] 6"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Adam Urban",
+    "section": "",
+    "text": "„I play therefore I am: a style of play is a way of being that reveals the unique profile of each community and affirms its right to be different. Tell me how you play and I’ll tell you who you are.“\nEduardo Galeano\n\n\n  \n    \n\n    \n  \n    \n     twitter\n  \n  \n    \n     Github\n  \n\n  \n  \nAdam Urban je sociolog a informační specialista působící v Praze. V současnosti je doktorandem na Fakultě sociálních věd Univerzity Karlovy, kde se zaměřuje na sociologii sportu a organizační studia – zejména na postavení profesionálních fotbalistů a roli hráčských unií v rozhodovacích procesech a správě sportu. Když se nevěnuje výzkumu mocenských sítí ve fotbale, věnuje se AI ve výzkumu a analýze fotbalových dat.\nVzdělání\n\nUniverzita Karlova, Praha | Ph.D. v oboru sociologie | 2021 – dosud\n\nUniverzita Karlova, Praha | Mgr. v oboru sociologie | 2019 – 2021\n\nUniverzita Karlova, Praha | Bc. v oboru sociologie | 2016 – 2019\nPraxe\n\nNárodní technická knihovna (NTK), Praha | Informační specialista, iniciativy AI iniciativy & AI gramotnost | 2023 – dosud\n\nInstitut sociologických studií, FSV UK | Lektor a výzkumník | 2023 – dosud"
+  }
+]

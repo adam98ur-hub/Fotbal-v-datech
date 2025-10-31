@@ -1,0 +1,17 @@
+---
+title: "blog"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: true
+---
+## Test
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean tempus egestas dolor et vulputate. Nam non viverra tellus, nec malesuada metus. Etiam dui nibh, pharetra a ligula a, euismod pellentesque nisl.

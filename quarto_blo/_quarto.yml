@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: docs          # <- tohle je důležité pro GitHub Pages
+    
+
+website:
+  description: "A blog built with Quarto"
+  site-url: https://your-website-url.example.com # you must change this appropriately for RSS feeds to work properly
+  title: "Fotbal, data, společnost"
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    logo: images/ball.svg
+    left:
+      - text: "Úvod"          # landing page
+        href: index.qmd
+      - text: "Archiv"        # blog archive
+        href: blog.qmd
+      - text: "O projektu"
+        href: about.qmd
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/
+      - icon: twitter
+        href: https://twitter.com
+format:
+  html:
+    page-layout: full
+    theme:
+      light: theme-football.scss
+    css: styles.css
+    respect-user-color-scheme: true
+    include-in-header: header.html
+
+    lang: cs
+
+date-format: iso
+language:
+  listing-page: "Články"
+  listing-date: "Publikováno"
+  listing-categories: "Témata"
+  listing-filter: "Filtrovat"   # kratší než "Filtrovat podle"
+  listing-sort: "Řadit"         # kratší než "Seřadit podle"
+
+    
+    
+
+editor: visual
+

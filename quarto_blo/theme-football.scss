@@ -1,0 +1,159 @@
+/*-- scss:defaults --*/
+
+/* barvy */
+$body-bg: #f6faf7;
+$body-color: #203032;
+$link-color: #2c7186;
+
+$navbar-bg: rgba(46,104,82,0.95);
+$navbar-fg: #ffffff;
+$navbar-hl: #ffffff;
+
+$footer-bg: #f6faf7;
+$footer-fg: #203032;
+
+$sidebar-bg: #ffffff;
+$sidebar-fg: #203032;
+
+/* typografie */
+$font-family-sans-serif: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: ui-monospace, SFMono-Regular, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+$font-size-root: 1rem;
+$h1-font-size: 2.25rem;
+$h2-font-size: 1.6rem;
+$h3-font-size: 1.25rem;
+
+/* toc */
+$toc-font-size: 0.9rem;
+$toc-color: #1f4955;
+$toc-active-border: #4e9a7c;
+$toc-inactive-border: #d9ede6;
+
+/* code */
+$code-block-border-left: #4e9a7c;
+$code-block-border-left-style: solid;
+$code-block-border-left-size: 4px;
+$code-block-padding-left: 0.8em;
+$code-block-bg: #edf5f1;
+$code-bg: #edf5f1;
+$code-color: #203032;
+
+$btn-code-copy-color: #4e9a7c;
+$btn-code-copy-color-active: #3a765f;
+
+/* callouts */
+$callout-border-width: 4px;
+$callout-color-note: #2c7186;
+$callout-color-tip: #4e9a7c;
+$callout-color-warning: #f0c35a;
+
+/* layout */
+$content-padding-top: 1.3rem;
+
+/*-- scss:rules --*/
+
+/* === NAVBAR === */
+body > header.navbar,
+body > .navbar,
+.navbar.navbar-expand-lg {
+  position: sticky !important;
+  top: 0;
+  z-index: 1200;
+  backdrop-filter: blur(8px);
+  background-color: rgba(46,104,82,0.95) !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+  border-bottom: none;
+  transition: background 0.3s ease;
+}
+
+.navbar .nav-link.active {
+  background: rgba(255,255,255,0.12);
+  border-radius: 999px;
+}
+
+/* hlavní obsah – zaoblit a dát lehký stín */
+main.content,
+.content {
+  background: rgba(255,255,255,0.6);
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.03);
+  backdrop-filter: blur(2px);
+  margin-top: 2rem;
+}
+
+/* nadpisy */
+main.content h2 {
+  margin-top: 2.4rem;
+  margin-bottom: 1.1rem;
+  border-left: 4px solid rgba(78,154,124,0.5);
+  padding-left: .65rem;
+}
+
+/* listing cards */
+.quarto-listing .listing-item {
+  background: rgba(255,255,255,0.9);
+  border: 1px solid rgba(78,154,124,0.08);
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.01);
+}
+.quarto-listing .listing-title {
+  font-weight: 600;
+}
+
+/* toc panel */
+.sidebar.toc, .toc-active {
+  background: rgba(255,255,255,0.85);
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.02);
+}
+
+/* když se načítá listing, hřiště schovej */
+body.listing-loading .bg-pitch-wrap {
+  opacity: 0.5;
+}
+
+/* normálně nech hřiště viditelné */
+.bg-pitch-wrap {
+  transition: opacity .25s ease;
+}
+
+/* jenom pro stránky s listingem */
+body.listing-page main.content,
+body.listing-page .content {
+  background: #ffffff !important;   /* plná bílá, žádné rgba */
+  backdrop-filter: none;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.03);
+}
+
+/* můžeš i trochu ztlumit hřiště za listingem */
+body.listing-page .bg-pitch-wrap {
+  opacity: .05;
+}
+/* listingové karty a kontejner – pevné pozadí, aby neblikaly */
+body.listing-page .quarto-listing,
+body.listing-page .listing-container-default,
+body.listing-page .quarto-listing .listing-item {
+  background: #ffffff !important;
+  backdrop-filter: none !important;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.03);
+}
+
+/* hlavní obsah zůstane průhledný */
+body.listing-page main.content,
+body.listing-page .content {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(2px);
+}
+
+/* Efekt: solid mode vypne průhlednost a přidá decentní ohraničení */
+body.solid-mode main.content,
+body.solid-mode .content {
+  background: #fff !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  backdrop-filter: none !important;
+  border: 3px solid rgba(78,154,124,0.25);
+  transition: all 0.01s ease;
+}
+
+
